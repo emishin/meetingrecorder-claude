@@ -7,3 +7,4 @@ skills/
 *.mcpb
 .DS_Store
 .gitignore
+CLAUDE.md
